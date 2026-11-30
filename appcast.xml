@@ -13,7 +13,7 @@ Copyright (c) 2026 Metaspook.
             <title>Version 0.7.4</title>
             <!-- Following text will be shown under 'Release Notes' title in dialog -->
             <!-- <description>Minor updates and improvements.</description> -->
-            <pubDate>Mon, 30 Nov 2026 06:22:00 +0000</pubDate>
+            <pubDate>Mon, 30 Nov 2026 07:30:21 +0000</pubDate>
             <enclosure url="https://pai2pai.github.io/downloads/pai2pai_v0.7.4_setup.exe" sparkle:version="0.7.4" sparkle:os="windows" />
         </item>
     </channel>
