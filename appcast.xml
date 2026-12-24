@@ -2,7 +2,7 @@
 <!-- 
 Flutter Windows app updater XML script.
 Author : Metaspook <metaspoo@gmail.com> 2025-11-11
-Updated: at 2026-12-17 by Metaspook
+Updated: at 2026-12-24 by Metaspook
 License: <http://opensource.org/licenses/MIT>
 Copyright (c) 2026 Metaspook.
 -->
@@ -10,11 +10,11 @@ Copyright (c) 2026 Metaspook.
     <channel>
         <title>Pai2Pai Windows Updates</title>
         <item>
-            <title>Version 0.7.9</title>
+            <title>Version 0.8.0</title>
             <!-- Following text will be shown under 'Release Notes' title in dialog -->
             <!-- <description>Minor updates and improvements.</description> -->
-            <pubDate>Thu, 17 Dec 2026 10:57:15 +0000</pubDate>
-            <enclosure url="https://pai2pai.github.io/downloads/pai2pai_v0.7.9_setup.exe" sparkle:version="0.7.9" sparkle:os="windows" />
+            <pubDate>Thu, 24 Dec 2026 10:24:13 +0000</pubDate>
+            <enclosure url="https://pai2pai.github.io/downloads/pai2pai_v0.8.0_setup.exe" sparkle:version="0.8.0" sparkle:os="windows" />
         </item>
     </channel>
 </rss>
